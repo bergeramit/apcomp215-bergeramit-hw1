@@ -20,6 +20,7 @@ WORKDIR /app
 # Copy the content of the local src directory to the working directory
 COPY --chown=app:app pyproject.toml .
 COPY --chown=app:app regression.py .
+COPY --chown=app:app test.py .
 
 # Install uv, create venv, and install requirements
 ENV PATH="/home/app/.local/bin:$PATH"
